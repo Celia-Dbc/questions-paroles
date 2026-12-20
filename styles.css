@@ -296,6 +296,9 @@ main {
 .song-bubble strong {
   font-size: 1.1rem;
 }
+.song-bubble strong {
+  font-family: "DM Sans", sans-serif;
+}
 
 /* ============================================================
    BOUTONS DE JEU
