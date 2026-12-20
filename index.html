@@ -48,14 +48,22 @@
     <section class="panel game" aria-live="polite">
       <div class="eyebrow" id="drawLabel">À vous de jouer</div>
       <p class="question" id="question">Piochez une question pour commencer.</p>
-      <div class="reveal" id="controls">
-        <button class="primary" id="draw">Piocher une question</button>
-      </div>
-      <div id="songReveal" class="revealed hidden"></div>
-      <div id="answerReveal" class="revealed answer hidden"></div>
-      <div class="reveal hidden" id="nextControls">
-        <button class="primary" id="nextDraw">Question suivante</button>
-      </div>
+     <!-- Zone des réponses : elles apparaissent au-dessus des boutons. -->
+<div class="reveal-results">
+  <div id="answerReveal" class="revealed answer hidden"></div>
+  <div id="songReveal" class="revealed song-bubble hidden"></div>
+</div>
+
+<!-- Zone des boutons : toujours regroupés en bas de la carte. -->
+<div class="game-actions">
+  <div class="reveal" id="controls">
+    <button class="primary" id="draw">Piocher une question</button>
+  </div>
+
+  <div class="reveal hidden" id="nextControls">
+    <button class="primary" id="nextDraw">Question suivante</button>
+  </div>
+</div>   
     </section>
 
     <!-- Historique de la partie active et informations de sauvegarde. -->
