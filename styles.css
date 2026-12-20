@@ -331,12 +331,11 @@ main {
    NOUVELLE DISPOSITION DE LA CARTE DE JEU
    ============================================================ */
 
-/* La carte organise ses éléments verticalement. */
 .game {
   justify-content: flex-start;
 }
 
-/* Zone des révélations : réponse à gauche, titre/artiste à droite. */
+/* Zone des révélations */
 .reveal-results {
   display: flex;
   align-items: flex-start;
@@ -346,13 +345,13 @@ main {
   margin-bottom: 24px;
 }
 
-/* La réponse prend la place principale. */
+/* Réponse */
 .reveal-results .answer {
   flex: 1 1 60%;
   min-width: 0;
 }
 
-/* Le titre et l'artiste apparaissent dans une petite bulle. */
+/* Titre et artiste */
 .reveal-results .song-bubble {
   flex: 0 1 240px;
   background: #f0eaf4;
@@ -361,39 +360,39 @@ main {
   font-size: .9rem;
 }
 
-/* Suppression des marges automatiques des anciennes révélations. */
+/* Révélations */
 .reveal-results .revealed {
   margin: 0;
   max-width: none;
 }
 
-/* Les commandes restent regroupées en bas de la carte. */
+/* Zone des boutons */
 .game-actions {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 12px;
   width: 100%;
-  margin-top: auto;
+  margin-top: 20px;
 }
 
-/* Les deux boutons de révélation ont la même couleur. */
+/* Boutons de révélation : pêche */
 #controls .secondary {
   background: var(--peach);
   color: var(--plum);
 }
 
-/* Le bouton suivant est bleu. */
+/* Bouton suivant : prune */
 #nextControls .primary {
-  background: #7195A7;
+  background: var(--plum);
   color: white;
 }
 
 #nextControls .primary:hover {
-  background: #5D8093;
+  background: #493858;
 }
 
-/* Adaptation aux petits écrans. */
+/* Adaptation mobile */
 @media(max-width:620px) {
   .reveal-results {
     gap: 8px;
@@ -407,9 +406,5 @@ main {
     flex: 0 1 42%;
     padding: 12px;
     font-size: .82rem;
-  }
-
-  .game-actions {
-    margin-top: auto;
   }
 }
