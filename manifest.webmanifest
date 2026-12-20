@@ -1,0 +1,16 @@
+{
+  "name": "Écoutez-vous vraiment les paroles ?",
+  "short_name": "Écoutez-vous",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F3ED",
+  "theme_color": "#30243D",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

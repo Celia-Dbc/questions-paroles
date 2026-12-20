@@ -1,0 +1,53 @@
+ÉCOUTEZ-VOUS VRAIMENT LES PAROLES ?
+====================================
+
+CONTENU DU DOSSIER
+------------------
+index.html          Structure de la page : les zones et les boutons.
+styles.css          Apparence : couleurs, tailles, espacements, affichage mobile.
+app.js              Fonctionnement : tirages, parties, historiques, sauvegarde.
+questions.js        Les 227 questions et leurs réponses.
+manifest.webmanifest Informations pour l'installation comme application.
+sw.js               Mise en cache des fichiers pour jouer hors connexion.
+icon.svg            Icône de l'application.
+
+MODIFIER LE JEU
+---------------
+1. Pour modifier le titre affiché, ouvrez index.html et cherchez le texte
+   « Écoutez-vous vraiment les paroles ? ».
+2. Pour modifier les couleurs ou les tailles, ouvrez styles.css. Les couleurs
+   principales sont tout en haut, dans :root.
+3. Pour ajouter ou corriger des questions, ouvrez questions.js. Chaque question
+   est un objet avec les champs id, title, artist, question et answer.
+   Chaque id doit être unique. Ne supprimez pas les virgules entre les objets.
+4. Pour changer le fonctionnement (tirage, historique, etc.), ouvrez app.js.
+   Des commentaires en français expliquent les grandes parties du fichier.
+
+PUBLIER SUR GITHUB PAGES
+------------------------
+1. Créez un nouveau dépôt GitHub. Pour GitHub Pages gratuit, choisissez un
+   dépôt public.
+2. Envoyez TOUS les fichiers de ce dossier à la racine du dépôt (pas seulement
+   index.html : les autres fichiers sont nécessaires).
+3. Dans le dépôt, ouvrez Settings > Pages.
+4. Dans « Build and deployment », choisissez « Deploy from a branch ».
+5. Choisissez la branche main et le dossier /(root), puis enregistrez.
+6. GitHub affichera l'adresse du site après quelques instants.
+7. Ouvrez cette adresse sur chaque téléphone avec Internet une première fois.
+   Ensuite, ajoutez le site à l'écran d'accueil depuis le menu du navigateur.
+
+UTILISATION ET SAUVEGARDE
+------------------------
+- Le jeu est adapté aux téléphones, tablettes et ordinateurs.
+- Chaque téléphone conserve ses propres parties et historiques.
+- Les historiques ne sont pas partagés entre les appareils.
+- Les données sont enregistrées dans le navigateur (stockage local).
+- Effacer les données du navigateur peut supprimer les historiques.
+- Le premier chargement nécessite Internet. Après mise en cache, le jeu peut
+  fonctionner hors connexion.
+
+TEST EN LOCAL
+-------------
+Ouvrir index.html directement permet de vérifier une partie de l'interface,
+mais le service worker et le mode hors connexion nécessitent une adresse HTTPS
+(comme le site publié sur GitHub Pages).

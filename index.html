@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#30243D">
+  <meta name="description" content="Un jeu pour tester si vous connaissez vraiment les paroles des chansons.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Écoutez-vous vraiment les paroles ?</title>
+</head>
+<body>
+  <!-- En-tête : le titre du jeu, sans phrase d'accroche supplémentaire. -->
+  <header class="top">
+    <h1>Écoutez-vous <span class="accent">vraiment les paroles ?</span></h1>
+  </header>
+
+  <main>
+    <!-- Gestion des parties et choix du mode de pioche. -->
+    <section class="panel">
+      <div class="row between">
+        <div class="party-field">
+          <p class="label">Votre partie</p>
+          <select id="partySelect" class="party-select" aria-label="Choisir une partie"></select>
+        </div>
+        <button class="small-btn" id="newParty">＋ Nouvelle partie</button>
+      </div>
+
+      <div class="row between party-actions">
+        <div class="stats" id="stats"></div>
+        <div class="row">
+          <button class="ghost" id="renameParty">Renommer</button>
+          <button class="ghost danger" id="resetParty">Réinitialiser</button>
+          <button class="ghost danger" id="deleteParty">Supprimer</button>
+        </div>
+      </div>
+
+      <p class="label mode-label">Comment piocher ?</p>
+      <div class="modes" role="group" aria-label="Mode de pioche">
+        <button class="mode-btn active" data-mode="all">Toutes les questions<span>Dans toute la liste</span></button>
+        <button class="mode-btn" data-mode="new">Questions inédites<span>Pas encore tirées dans cette partie</span></button>
+        <button class="mode-btn" data-mode="played">Déjà jouées<span>Déjà tirées dans cette partie</span></button>
+      </div>
+    </section>
+
+    <!-- Zone de jeu : question, titre/artiste, puis réponse. -->
+    <section class="panel game" aria-live="polite">
+      <div class="eyebrow" id="drawLabel">À vous de jouer</div>
+      <p class="question" id="question">Piochez une question pour commencer.</p>
+      <div class="reveal" id="controls">
+        <button class="primary" id="draw">Piocher une question</button>
+      </div>
+      <div id="songReveal" class="revealed hidden"></div>
+      <div id="answerReveal" class="revealed answer hidden"></div>
+      <div class="reveal hidden" id="nextControls">
+        <button class="primary" id="nextDraw">Question suivante</button>
+      </div>
+    </section>
+
+    <!-- Historique de la partie active et informations de sauvegarde. -->
+    <section class="panel">
+      <details class="history" id="historyDetails">
+        <summary id="historySummary">Historique de la partie</summary>
+        <ol class="history-list" id="historyList"></ol>
+      </details>
+      <p class="notice">Les parties et leurs historiques sont enregistrés sur cet appareil. Ils ne sont pas synchronisés avec d’autres téléphones. Si vous effacez les données du navigateur, l’historique sera perdu.</p>
+      <div class="install-tip">
+        <strong>Pour jouer hors connexion :</strong> ouvrez cette page une première fois avec Internet, puis ajoutez-la à l’écran d’accueil depuis le menu de votre navigateur. Elle pourra ensuite être relancée sans connexion.
+      </div>
+    </section>
+
+    <p class="footer"><span id="questionCount">227</span> questions · Une partie, un historique</p>
+  </main>
+
+  <!-- Petite fenêtre utilisée pour créer ou renommer une partie. -->
+  <div class="modal-back hidden" id="modalBack">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle">Nouvelle partie</h2>
+      <label for="partyName" class="label">Nom de la partie</label>
+      <input id="partyName" maxlength="40" placeholder="Ex. Noël 2026">
+      <div class="modal-actions">
+        <button class="ghost" id="cancelModal">Annuler</button>
+        <button class="primary" id="confirmModal">Créer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- L'ordre est important : les questions doivent être chargées avant app.js. -->
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
