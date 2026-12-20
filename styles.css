@@ -292,6 +292,10 @@ main {
   margin-top:2px;
   line-height:1.2;
 }
+/* Taille du titre de la musique */
+.song-bubble strong {
+  font-size: 1.1rem;
+}
 
 /* ============================================================
    BOUTONS DE JEU
@@ -517,8 +521,8 @@ main {
    /* Réduire la largeur des boutons de gestion des parties sur mobile */
 @media (max-width: 600px) {
   .party-actions button {
-    padding-left: 8px;
-    padding-right: 8px;
+    padding-left: 6px;
+    padding-right: 6px;
   }
    
 }
