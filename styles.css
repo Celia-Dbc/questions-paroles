@@ -254,7 +254,7 @@ main {
 .reveal-results .song-bubble {
   width:fit-content;
   max-width:90%;
-  line-height:1.2;
+  line-height:1;
   padding:10px 18px;
   background:#f0eaf4;
   border:1px solid var(--lav);
