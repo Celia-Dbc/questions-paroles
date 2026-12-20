@@ -512,4 +512,14 @@ main {
   .row .small-btn {
     flex:1;
   }
+
+
+   /* Réduire la largeur des boutons de gestion des parties sur mobile */
+@media (max-width: 600px) {
+  .party-actions button {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+   
+}
 }
