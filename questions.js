@@ -334,8 +334,8 @@ window.QUESTIONS = [
     title: "Le blues du businessman",
     artist: "Claude Dubois",
     question:
-      "J'aurais voulu être un artiste. Mais pour pouvoir faire quoi ?\nPlus Dur : J'suis pas heureux mais j'en ai l'air. Qu’ai-je perdu depuis qu'j'ai le sens des affaires ?",
-    answer: "Mon numéro\nPlus Dur : Le sens de l’humour",
+      "J'aurais voulu être un artiste. Mais pour pouvoir faire quoi ?",
+    answer: "Mon numéro",
   },
   {
     id: 43,
@@ -357,8 +357,8 @@ window.QUESTIONS = [
     title: "Je l’aime à mourir",
     artist: "Francis Cabrel",
     question:
-      "Moi je n'étais rien et voilà qu'aujourd'hui. De quoi suis-je le gardien ?\nVous pouvez détruire tout ce qu'il vous plaira. Elle n'a qu'à ouvrir l'espace de ses bras pour tout reconstruire. De quoi a t’elle gommé les chiffres ?",
-    answer: "Du sommeil de ses nuits\nDes horloges du quartier",
+      "Moi je n'étais rien et voilà qu'aujourd'hui. De quoi suis-je le gardien ?",
+    answer: "Du sommeil de ses nuits",
   },
   {
     id: 46,
@@ -443,8 +443,8 @@ window.QUESTIONS = [
     title: "Quand la musique est bonne",
     artist: "Jean-Jacques Goldman",
     question:
-      "J'ai trop saigné sur les Gibson et trop rôdé dans les Tobacco Road\nY'a plus que les caisses qui me raisonnent et quand je me casse, comment est-ce que je voyage ?",
-    answer: "En fraude",
+      "J'ai trop saigné sur les Gibson et trop rôdé dans les Tobacco Road. Y'a plus que les caisses qui me raisonnent et quand je me casse, comment est-ce que je voyage ?",
+    answer: "Toujours en fraude",
   },
   {
     id: 57,
@@ -1202,8 +1202,8 @@ window.QUESTIONS = [
     title: "Le dîner",
     artist: "Bénabar",
     question:
-      "Qu’est-ce qu’on commandera toi la télé et moi ?\nPlus dur : En plus faut que je fasse un régime, ma chemise me boudine. J'ai l'air de quoi ? (Je peux pas sortir comme ça.)",
-    answer: "Des pizzas\nPlus dur : d'une chipolata",
+      "Qu’est-ce qu’on commandera toi la télé et moi ?",
+    answer: "Des pizzas",
   },
   {
     id: 155,
@@ -1692,8 +1692,8 @@ window.QUESTIONS = [
     title: "San Francisco",
     artist: "Maxime Le Forrestier",
     question:
-      "C'est une maison de quelle couleur, qui est adossée à la colline ?\nDans cette maison à la couleur particulière, on y vient à pied, on ne frappe pas. Pourquoi ?",
-    answer: "Bleue\nCeux qui vivent là, ont jeté la clé",
+      "C'est une maison de quelle couleur, qui est adossée à la colline ?",
+    answer: "Bleue",
   },
   {
     id: 218,
@@ -1763,5 +1763,36 @@ window.QUESTIONS = [
     artist: "Alain Souchon",
     question: "Il boit quoi Jimmy, dans sa Chrysler ?",
     answer: "Du gin",
+  },
+   {
+    id: 227,
+    title: "Le dîner",
+    artist: "Bénabar",
+    question: "En plus faut que je fasse un régime, ma chemise me boudine. J'ai l'air de quoi ? (Je peux pas sortir comme ça.)",
+    answer: "D'une chipolata",
+  },
+   {
+    id: 228,
+    title: "Le blues du businessman",
+    artist: "Claude Dubois",
+    question:
+      "J'suis pas heureux mais j'en ai l'air. Qu’ai-je perdu depuis qu'j'ai le sens des affaires ?",
+    answer: "Le sens de l’humour",
+  },
+     {
+    id: 229,
+    title: "Je l’aime à mourir",
+    artist: "Francis Cabrel",
+    question:
+      "Vous pouvez détruire tout ce qu'il vous plaira. Elle n'a qu'à ouvrir l'espace de ses bras pour tout reconstruire. De quoi a t’elle gommé les chiffres ?",
+    answer: "Des horloges du quartier",
+  },
+    {
+    id: 230,
+    title: "San Francisco",
+    artist: "Maxime Le Forrestier",
+    question:
+      "Dans cette maison à la couleur particulière, on y vient à pied, on ne frappe pas. Pourquoi ?",
+    answer: "Ceux qui vivent là, ont jeté la clé",
   },
 ];
