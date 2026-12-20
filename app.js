@@ -135,9 +135,15 @@
     $("question").textContent = "Piochez une question pour commencer.";
 
     // Au départ, seul le bouton de pioche est affiché.
-    $("controls").classList.remove("hidden");
-    $("controls").innerHTML =
-      '<button class="primary" id="draw">Piocher une question</button>';
+    $("controls").innerHTML = `
+  <button class="secondary" id="showSong">
+    Afficher le titre et l’artiste
+  </button>
+  <button class="secondary" id="showAnswer">
+    Afficher la réponse
+  </button>
+`;
+
 
     // Masquage des révélations et du bouton suivant.
     $("songReveal").classList.add("hidden");
