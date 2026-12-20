@@ -252,12 +252,13 @@ main {
 
 /* Titre et artiste */
 .reveal-results .song-bubble {
-  width:100%;
-  max-width:600px;
+  width:fit-content;
+  max-width:90%;
+  padding:10px 18px;
   background:#f0eaf4;
   border:1px solid var(--lav);
-  border-radius:18px;
-  font-size:.9rem;
+  border-radius:14px;
+  font-size:.85rem;
 }
 
 /* Style commun aux deux révélations */
@@ -328,12 +329,6 @@ main {
 #controls .secondary {
   background:var(--peach);
   color:var(--plum);
-   /* Bouton titre et artiste : format plus compact */
-#controls #showSong {
-  padding:9px 14px;
-  font-size:.85rem;
-  border-radius:10px;
-}
 }
 
 /* Le bouton Question suivante reste prune */
