@@ -252,9 +252,8 @@
     if (!currentQuestion) return;
 
     $("songReveal").innerHTML = `
-      <strong>${escapeHTML(currentQuestion.title)}</strong><br>
-      ${escapeHTML(currentQuestion.artist)}
-    `;
+  <strong>${escapeHTML(currentQuestion.title)}</strong><br><span class="artist-name">${escapeHTML(currentQuestion.artist)}</span>
+`;
 
     $("songReveal").classList.remove("hidden");
   }
