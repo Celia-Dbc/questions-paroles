@@ -12,51 +12,68 @@
   --white:#fffdfa;
   --line:#e7dfeb;
   --muted:#756d79;
-  --shadow:0 12px 35px #30243d12}
-
+  --shadow:0 12px 35px #30243d12;
+}
 
 * {
-  box-sizing:border-box}
+  box-sizing:border-box;
+}
 
 body {
   margin:0;
   background:var(--ivory);
   color:var(--plum);
   font-family:'DM Sans',sans-serif;
-  min-height:100vh}
+  min-height:100vh;
+}
 
 button,input,select {
-  font:inherit}
+  font:inherit;
+}
 
 button {
-  cursor:pointer}
+  cursor:pointer;
+}
 
 button:focus-visible,input:focus-visible,select:focus-visible {
   outline:3px solid var(--peach);
-  outline-offset:3px}
+  outline-offset:3px;
+}
 
+
+/* ============================================================
+   EN-TÊTE
+   ============================================================ */
 
 .top {
   background:var(--plum);
   color:var(--ivory);
   padding:30px 20px 34px;
-  text-align:center}
+  text-align:center;
+}
 
 .top h1 {
   font:700 clamp(1.8rem,5vw,3rem)/1.08 Fraunces,serif;
   max-width:760px;
   margin:0 auto;
-  letter-spacing:-.035em}
+  letter-spacing:-.035em;
+}
 
 .top .accent {
   display:block;
-  color:var(--peach)}
+  color:var(--peach);
+}
 
+
+/* ============================================================
+   STRUCTURE GÉNÉRALE
+   ============================================================ */
 
 main {
   width:min(900px,100%);
   margin:0 auto;
-  padding:24px 18px 56px}
+  padding:24px 18px 56px;
+}
 
 .panel {
   background:var(--white);
@@ -64,16 +81,24 @@ main {
   border-radius:22px;
   padding:22px;
   box-shadow:var(--shadow);
-  margin-bottom:18px}
+  margin-bottom:18px;
+}
 
 .row {
   display:flex;
   align-items:center;
   gap:12px;
-  flex-wrap:wrap}
+  flex-wrap:wrap;
+}
 
 .between {
-  justify-content:space-between}
+  justify-content:space-between;
+}
+
+
+/* ============================================================
+   TEXTES ET LIBELLÉS
+   ============================================================ */
 
 .label {
   font-size:.76rem;
@@ -81,7 +106,19 @@ main {
   letter-spacing:.11em;
   font-weight:700;
   color:var(--muted);
-  margin:0 0 8px}
+  margin:0 0 8px;
+}
+
+.stats {
+  font-size:.88rem;
+  color:var(--muted);
+  white-space:nowrap;
+}
+
+
+/* ============================================================
+   GESTION DES PARTIES
+   ============================================================ */
 
 .party-select {
   min-width:0;
@@ -91,48 +128,60 @@ main {
   border-radius:12px;
   background:white;
   color:var(--plum);
-  font-weight:600}
+  font-weight:600;
+}
 
 .small-btn,.mode-btn,.primary,.secondary,.ghost {
   border:0;
   border-radius:12px;
   padding:12px 16px;
   font-weight:700;
-  transition:transform .15s,background .15s}
+  transition:transform .15s,background .15s;
+}
 
 .small-btn:active,.mode-btn:active,.primary:active,.secondary:active {
-  transform:scale(.98)}
+  transform:scale(.98);
+}
 
 .small-btn {
   background:var(--lav);
-  color:var(--plum)}
+  color:var(--plum);
+}
 
 .ghost {
   background:transparent;
   color:var(--muted);
-  padding:8px 10px}
+  padding:8px 10px;
+}
 
 .ghost:hover {
   background:#f2edf5;
-  color:var(--plum)}
+  color:var(--plum);
+}
 
-.stats {
-  font-size:.88rem;
-  color:var(--muted);
-  white-space:nowrap}
+.danger {
+  color:#9a4141;
+}
+
+
+/* ============================================================
+   MODES DE PIOCHE
+   ============================================================ */
 
 .modes {
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:10px;
-  margin-top:12px}
+  margin-top:12px;
+}
 
 .mode-btn {
   background:#f1edf4;
   color:var(--plum);
   border:1px solid transparent;
   text-align:left;
-  min-height:82px}
+  min-height:82px;
+}
 
 .mode-btn span {
   display:block;
@@ -140,12 +189,18 @@ main {
   font-weight:500;
   color:var(--muted);
   margin-top:5px;
-  line-height:1.35}
+  line-height:1.35;
+}
 
 .mode-btn.active {
   background:var(--lav);
-  border-color:var(--mauve)}
+  border-color:var(--mauve);
+}
 
+
+/* ============================================================
+   CARTE DE JEU
+   ============================================================ */
 
 .game {
   padding:clamp(22px,5vw,42px);
@@ -153,7 +208,8 @@ main {
   min-height:300px;
   display:flex;
   flex-direction:column;
-  justify-content:center}
+  justify-content:flex-start;
+}
 
 .eyebrow {
   font-size:.75rem;
@@ -161,7 +217,8 @@ main {
   letter-spacing:.13em;
   color:var(--mauve);
   font-weight:700;
-  margin-bottom:18px}
+  margin-bottom:18px;
+}
 
 .question {
   font-size:clamp(1.2rem,3vw,1.8rem);
@@ -169,87 +226,201 @@ main {
   font-weight:600;
   white-space:pre-line;
   max-width:700px;
-  margin:0 auto 28px}
+  margin:0 auto 28px;
+}
+
+
+/* ============================================================
+   RÉVÉLATIONS
+   La réponse apparaît au-dessus du titre et de l'artiste.
+   ============================================================ */
+
+.reveal-results {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  width:100%;
+  margin-bottom:24px;
+}
+
+/* Réponse */
+.reveal-results .answer {
+  width:100%;
+  min-width:0;
+}
+
+/* Titre et artiste */
+.reveal-results .song-bubble {
+  width:100%;
+  max-width:600px;
+  background:#f0eaf4;
+  border:1px solid var(--lav);
+  border-radius:18px;
+  font-size:.9rem;
+}
+
+/* Style commun aux deux révélations */
+.reveal-results .revealed {
+  margin:0;
+  max-width:600px;
+}
+
+.revealed {
+  padding:16px 18px;
+  background:#f6f1f8;
+  border-radius:14px;
+  line-height:1.55;
+  white-space:pre-line;
+}
+
+.revealed strong {
+  font-family:Fraunces,serif;
+  font-size:1.35rem;
+}
+
+.answer {
+  background:#fbf0e9;
+}
+
+
+/* ============================================================
+   BOUTONS DE JEU
+   ============================================================ */
 
 .reveal {
   display:flex;
   gap:10px;
   justify-content:center;
-  flex-wrap:wrap}
+  flex-wrap:wrap;
+}
 
+/* Bouton principal : prune */
 .primary {
   background:var(--plum);
   color:white;
-  padding:14px 22px}
+  padding:14px 22px;
+}
 
 .primary:hover {
-  background:#493858}
+  background:#493858;
+}
 
+/* Boutons secondaires : pêche */
 .secondary {
   background:var(--peach);
   color:var(--plum);
-  padding:14px 22px}
+  padding:14px 22px;
+}
 
-.revealed {
-  margin:18px auto 0;
-  padding:16px 18px;
-  background:#f6f1f8;
-  border-radius:14px;
-  max-width:600px;
-  line-height:1.55;
-  white-space:pre-line}
+/* Zone des boutons : sous les révélations */
+.game-actions {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  width:100%;
+  margin-top:20px;
+}
 
-.revealed strong {
-  font-family:Fraunces,serif;
-  font-size:1.35rem}
+/* Les deux boutons de révélation restent pêche */
+#controls .secondary {
+  background:var(--peach);
+  color:var(--plum);
+}
 
-.answer {
-  background:#fbf0e9}
+/* Le bouton Question suivante reste prune */
+#nextControls .primary {
+  background:var(--plum);
+  color:white;
+}
+
+#nextControls .primary:hover {
+  background:#493858;
+}
+
+
+/* ============================================================
+   ÉLÉMENTS MASQUÉS
+   ============================================================ */
 
 .hidden {
-  display:none!important}
+  display:none!important;
+}
 
 .empty {
   color:var(--muted);
-  line-height:1.6}
+  line-height:1.6;
+}
+
+
+/* ============================================================
+   HISTORIQUE
+   ============================================================ */
 
 .history {
-  margin-top:12px}
+  margin-top:12px;
+}
 
 .history summary {
   cursor:pointer;
   font-weight:700;
   color:var(--mauve);
-  padding:6px 0}
+  padding:6px 0;
+}
 
 .history-list {
   padding:8px 0 0;
   margin:0;
   list-style:none;
   max-height:300px;
-  overflow:auto}
+  overflow:auto;
+}
 
 .history-list li {
   padding:10px 0;
   border-top:1px solid var(--line);
-  font-size:.9rem}
+  font-size:.9rem;
+}
 
 .history-list small {
   display:block;
   color:var(--muted);
-  margin-top:3px}
+  margin-top:3px;
+}
+
+
+/* ============================================================
+   INFORMATIONS ET CONSEILS
+   ============================================================ */
 
 .notice {
   font-size:.83rem;
   color:var(--muted);
   line-height:1.5;
-  margin:12px 2px 0}
+  margin:12px 2px 0;
+}
 
 .footer {
   text-align:center;
   color:var(--muted);
   font-size:.78rem;
-  margin:26px 0}
+  margin:26px 0;
+}
+
+.install-tip {
+  background:#f0eaf4;
+  border-radius:13px;
+  padding:13px 15px;
+  font-size:.85rem;
+  line-height:1.5;
+  margin-top:18px;
+}
+
+
+/* ============================================================
+   FENÊTRE DE CRÉATION / RENOMMAGE
+   ============================================================ */
 
 .modal-back {
   position:fixed;
@@ -258,18 +429,21 @@ main {
   display:grid;
   place-items:center;
   padding:18px;
-  z-index:5}
+  z-index:5;
+}
 
 .modal {
   width:min(420px,100%);
   background:var(--ivory);
   border-radius:20px;
   padding:24px;
-  box-shadow:0 20px 60px #0003}
+  box-shadow:0 20px 60px #0003;
+}
 
 .modal h2 {
   font:700 1.6rem Fraunces,serif;
-  margin:0 0 16px}
+  margin:0 0 16px;
+}
 
 .modal input {
   width:100%;
@@ -278,133 +452,55 @@ main {
   border-radius:11px;
   background:white;
   margin:4px 0 14px;
-  color:var(--plum)}
+  color:var(--plum);
+}
 
 .modal-actions {
   display:flex;
   gap:8px;
   justify-content:flex-end;
-  flex-wrap:wrap}
-
-.danger {
-  color:#9a4141}
-
-.install-tip {
-  background:#f0eaf4;
-  border-radius:13px;
-  padding:13px 15px;
-  font-size:.85rem;
-  line-height:1.5;
-  margin-top:18px}
-
-
-@media(max-width:620px) {
-  .top {
-  padding:26px 16px 30px}
-
-.panel {
-  padding:17px;
-  border-radius:18px}
-
-.modes {
-  grid-template-columns:1fr}
-
-.mode-btn {
-  min-height:0;
-  padding:13px 15px}
-
-.mode-btn span {
-  display:inline;
-  margin-left:5px}
-
-.stats {
-  width:100%}
-
-.game {
-  min-height:330px}
-
-.row .small-btn {
-  flex:1}
+  flex-wrap:wrap;
 }
+
 
 /* ============================================================
-   NOUVELLE DISPOSITION DE LA CARTE DE JEU
+   ADAPTATION AUX MOBILES ET TABLETTES
    ============================================================ */
 
-.game {
-  justify-content: flex-start;
-}
-
-/* Zone des révélations */
-.reveal-results {
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 12px;
-  width: 100%;
-  margin-bottom: 24px;
-}
-
-/* Réponse */
-.reveal-results .answer {
-  flex: 1 1 60%;
-  min-width: 0;
-}
-
-/* Titre et artiste */
-.reveal-results .song-bubble {
-  flex: 0 1 240px;
-  background: #f0eaf4;
-  border: 1px solid var(--lav);
-  border-radius: 18px;
-  font-size: .9rem;
-}
-
-/* Révélations */
-.reveal-results .revealed {
-  margin: 0;
-  max-width: none;
-}
-
-/* Zone des boutons */
-.game-actions {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  width: 100%;
-  margin-top: 20px;
-}
-
-/* Boutons de révélation : pêche */
-#controls .secondary {
-  background: var(--peach);
-  color: var(--plum);
-}
-
-/* Bouton suivant : prune */
-#nextControls .primary {
-  background: var(--plum);
-  color: white;
-}
-
-#nextControls .primary:hover {
-  background: #493858;
-}
-
-/* Adaptation mobile */
 @media(max-width:620px) {
-  .reveal-results {
-    gap: 8px;
+
+  .top {
+    padding:26px 16px 30px;
   }
 
-  .reveal-results .answer {
-    flex: 1 1 55%;
+  .panel {
+    padding:17px;
+    border-radius:18px;
   }
 
-  .reveal-results .song-bubble {
-    flex: 0 1 42%;
-    padding: 12px;
-    font-size: .82rem;
+  .modes {
+    grid-template-columns:1fr;
+  }
+
+  .mode-btn {
+    min-height:0;
+    padding:13px 15px;
+  }
+
+  .mode-btn span {
+    display:inline;
+    margin-left:5px;
+  }
+
+  .stats {
+    width:100%;
+  }
+
+  .game {
+    min-height:330px;
+  }
+
+  .row .small-btn {
+    flex:1;
   }
 }
