@@ -6,11 +6,12 @@
    ============================================================ */
 
 (() => {
-  // Raccourci pour retrouver un élément HTML grâce à son identifiant.
+
+  // Raccourci pour retrouver un élément HTML.
   const $ = (id) => document.getElementById(id);
 
   // Nom utilisé pour enregistrer les parties dans le navigateur.
-  // Ne pas le modifier si vous souhaitez conserver les historiques.
+  // Ne pas le modifier pour conserver les historiques existants.
   const STORAGE_KEY = "ecoutez-vous-vraiment-v1";
 
   // Modes de pioche : toutes, inédites ou déjà jouées.
@@ -20,6 +21,7 @@
 
   // Chargement des parties enregistrées.
   let database = loadDatabase();
+
 
   // ----------------------------------------------------------
   // 1. ENREGISTREMENT DES PARTIES
@@ -80,6 +82,7 @@
     })[character]);
   }
 
+
   // ----------------------------------------------------------
   // 2. MISE À JOUR DE L'INTERFACE
   // ----------------------------------------------------------
@@ -124,6 +127,7 @@
     });
   }
 
+
   // ----------------------------------------------------------
   // 3. RÉINITIALISATION DE LA CARTE DE JEU
   // ----------------------------------------------------------
@@ -135,24 +139,19 @@
     $("question").textContent = "Piochez une question pour commencer.";
 
     // Au départ, seul le bouton de pioche est affiché.
-    $("controls").innerHTML = `
-  <button class="secondary" id="showSong">
-    Afficher le titre et l’artiste
-  </button>
-  <button class="secondary" id="showAnswer">
-    Afficher la réponse
-  </button>
-`;
+    $("controls").classList.remove("hidden");
+    $("controls").innerHTML =
+      '<button class="primary" id="draw">Piocher une question</button>';
 
-
-    // Masquage des révélations et du bouton suivant.
+    // Masquer les révélations et le bouton suivant.
     $("songReveal").classList.add("hidden");
     $("answerReveal").classList.add("hidden");
     $("nextControls").classList.add("hidden");
 
-    // Le bouton de pioche lance une nouvelle question.
+    // Relier le bouton de pioche à sa fonction.
     $("draw").addEventListener("click", drawQuestion);
   }
+
 
   // ----------------------------------------------------------
   // 4. TIRAGE D'UNE QUESTION
@@ -177,6 +176,8 @@
 
     // Si aucune question ne correspond au mode choisi.
     if (questionPool.length === 0) {
+      currentQuestion = null;
+
       $("drawLabel").textContent = "Plus de questions disponibles";
 
       $("question").textContent = mode === "new"
@@ -204,7 +205,7 @@
     const randomIndex = Math.floor(Math.random() * questionPool.length);
     currentQuestion = questionPool[randomIndex];
 
-    // Enregistrement de la question dans l'historique de la partie.
+    // Enregistrement de la question dans l'historique.
     if (!party.played.includes(currentQuestion.id)) {
       party.played.push(currentQuestion.id);
       saveDatabase();
@@ -214,33 +215,34 @@
     $("drawLabel").textContent = "À vous de jouer";
     $("question").textContent = currentQuestion.question;
 
-    // Les deux boutons de révélation sont créés ensemble.
-    // Ils restent visibles pendant toute la question.
+    // Création des deux boutons de révélation.
+    // Ils ont tous les deux la classe secondary (couleur pêche).
     $("controls").classList.remove("hidden");
 
     $("controls").innerHTML = `
       <button class="secondary" id="showSong">
         Afficher le titre et l’artiste
       </button>
-      <button class="primary" id="showAnswer">
+      <button class="secondary" id="showAnswer">
         Afficher la réponse
       </button>
     `;
 
-    // Connexion des boutons à leurs fonctions respectives.
+    // Connexion des boutons à leurs fonctions.
     $("showSong").addEventListener("click", showSongAndArtist);
     $("showAnswer").addEventListener("click", showAnswer);
 
-    // Réinitialisation des révélations précédentes.
+    // Masquage des révélations de la question précédente.
     $("songReveal").classList.add("hidden");
     $("answerReveal").classList.add("hidden");
 
-    // Le bouton suivant reste visible pendant la question.
+    // Affichage du bouton suivant.
     $("nextControls").classList.remove("hidden");
 
     // Mise à jour de l'historique et des statistiques.
     render();
   }
+
 
   // ----------------------------------------------------------
   // 5. RÉVÉLATION DU TITRE ET DE L'ARTISTE
@@ -257,6 +259,7 @@
     $("songReveal").classList.remove("hidden");
   }
 
+
   // ----------------------------------------------------------
   // 6. RÉVÉLATION DE LA RÉPONSE
   // ----------------------------------------------------------
@@ -268,6 +271,7 @@
     $("answerReveal").textContent = currentQuestion.answer;
     $("answerReveal").classList.remove("hidden");
   }
+
 
   // ----------------------------------------------------------
   // 7. CRÉATION ET RENOMMAGE DES PARTIES
@@ -320,6 +324,7 @@
     render();
     resetQuestionCard();
   }
+
 
   // ----------------------------------------------------------
   // 8. ÉVÉNEMENTS DES BOUTONS ET MENUS
@@ -388,6 +393,7 @@
 
   // Le bouton "Question suivante" tire une nouvelle question.
   $("nextDraw").addEventListener("click", drawQuestion);
+
 
   // ----------------------------------------------------------
   // 9. DÉMARRAGE DU JEU ET MODE HORS CONNEXION
