@@ -78,7 +78,7 @@ window.QUESTIONS = [
     id: 8,
     title: "Les copains d’abord",
     artist: "Georges Brassens",
-    question: "Comment et où naviguaient le bateau « les copains d’abord » ?",
+    question: "Comment et où naviguait le bateau « les copains d’abord » ?",
     answer: "En père peinard, sur la grand mare des canards",
   },
   {
@@ -94,7 +94,7 @@ window.QUESTIONS = [
     title: "Aline",
     artist: "Christophe",
     question:
-      "Qu’avait-je dessiné sur le sable, avant qu’il pleuve et qu’elle disparaisse ?",
+      "Qu’avais-je dessiné sur le sable, avant qu’il pleuve et qu’elle disparaisse ?",
     answer: "Son doux visage, qui me souriait",
   },
   {
@@ -117,7 +117,7 @@ window.QUESTIONS = [
     id: 13,
     title: "La bohème",
     artist: "Charles Aznavour",
-    question: "Que faisait Montmartre jusque sous nos fenêtre en ce temps-là ?",
+    question: "Que faisait Montmartre jusque sous nos fenêtres en ce temps-là ?",
     answer: "Elle accrochait ses lilas",
   },
   {
@@ -153,32 +153,28 @@ window.QUESTIONS = [
     id: 18,
     title: "Comme d’habitude",
     artist: "Claude François",
-    question:
-      "Je me lève et je te bouscule, que se passe-t-il comme d’habitude ?",
+    question: "Je me lève et je te bouscule, que se passe-t-il comme d’habitude ?",
     answer: "Tu n’te réveilles pas",
   },
   {
     id: 19,
     title: "Emmenez-moi",
     artist: "Charles Aznavour",
-    question:
-      "Vers les docks où le poids et l'ennui, me courbent le dos, comment arrivent les bateaux ?",
+    question: "Vers les docks où le poids et l'ennui, me courbent le dos, comment arrivent les bateaux ?",
     answer: "Le ventre alourdi de fruits",
   },
   {
     id: 20,
     title: "Le téléfon",
     artist: "Nino Ferrer",
-    question:
-      "Monsieur Gaston s’occupe du téléfon, comment est Bernadette ? Et sa cousine ?\nComment est Marie-Berthe ? Que font Edouard et Léontine?",
-    answer:
-      "Bernadette, elle est très chouette. Et sa cousine, elle est divine. Marie-Berthe, elle est experte. Edouard fume le cigare. Léontine fait la cuisine",
+    question: "Monsieur Gaston s’occupe du téléfon, comment est Bernadette ? Et sa cousine ?\nComment est Marie-Berthe ? Que font Edouard et Léontine?",
+    answer: "Bernadette, elle est très chouette. Et sa cousine, elle est divine. Marie-Berthe, elle est experte. Edouard fume le cigare. Léontine fait la cuisine",
   },
   {
     id: 21,
     title: "Il est cinq heures, Paris s’éveille",
     artist: "Jacques Dutronc",
-    question: "Il est quelle heure quand paris s’éveille ?",
+    question: "Il est quelle heure quand Paris s’éveille ?",
     answer: "5 heures",
   },
   {
@@ -192,8 +188,7 @@ window.QUESTIONS = [
     id: 23,
     title: "Les champs Elysées",
     artist: "Joe Dassin",
-    question:
-      "Que t’ai-je dit quand je m’baladais sur l’avenue, le coeur ouvert à l’inconnu ?",
+    question: "Que t’ai-je dit quand je m’baladais sur l’avenue, le coeur ouvert à l’inconnu ?",
     answer: "N’importe quoi",
   },
   {
@@ -214,7 +209,7 @@ window.QUESTIONS = [
     id: 26,
     title: "Pour un flirt",
     artist: "Michel Delpech",
-    question: "Pour un flirt avec toi pour quoi serais-je prêt à tout ?",
+    question: "Pour un flirt avec toi, pour quoi serais-je prêt à tout ?",
     answer: "Pour un simple rendez-vous",
   },
   {
@@ -228,8 +223,7 @@ window.QUESTIONS = [
     id: 28,
     title: "Une belle histoire",
     artist: "Michel Fugain",
-    question:
-      "Il rentrait chez lui, là-haut vers le brouillard. Où descendait-elle ?",
+    question: "Il rentrait chez lui, là-haut vers le brouillard. Où descendait-elle ?",
     answer: "Dans le midi",
   },
   {
@@ -243,8 +237,7 @@ window.QUESTIONS = [
     id: 30,
     title: "J’ai 10 ans",
     artist: "Alain Souchon",
-    question:
-      "Je sais que c’est pas vrai, mais depuis combien de temps j’ai 10 ans ?",
+    question: "Je sais que c’est pas vrai, mais depuis combien de temps j’ai 10 ans ?",
     answer: "Ça fait bientôt quinze ans",
   },
   {
@@ -265,23 +258,21 @@ window.QUESTIONS = [
     id: 33,
     title: "J’ai encore révé d’elle",
     artist: "Il était une fois",
-    question: "J’ai encore rêvé d’elle. À quel point l’ai-je serrée si fort ?",
+    question: "J’ai encore rêvé d’elle. À quel point l’ai-je rêvé si fort ?",
     answer: "Que les draps s’en souviennent",
   },
   {
     id: 34,
     title: "Cette année-là",
     artist: "Claude François",
-    question:
-      "Cette année-là je chantais pour la première fois. c’était quelle année ?",
+    question:  "Cette année-là, je chantais pour la première fois. C’était quelle année ?",
     answer: "C’était l’année 62",
   },
   {
     id: 35,
     title: "Gabrielle",
     artist: "Johnny Hallyday",
-    question:
-      "C'était ma peine, forçat de l'amour. Combien d’années de chaînes sans voir le jour ? (Et bonne chance à celui qui veut ma place)",
+    question: "C'était ma peine, forçat de l'amour. Combien d’années de chaînes sans voir le jour ? (Et bonne chance à celui qui veut ma place)",
     answer: "10 ans",
   },
   {
@@ -295,8 +286,7 @@ window.QUESTIONS = [
     id: 37,
     title: "Rockollection",
     artist: "Laurent Voulzy",
-    question:
-      "On a tous dans l'cœur une petite fille oubliée. Une jupe plissée, queue d'cheval à la sortie du lycée. Que chantait-elle ?",
+    question: "On a tous dans l'cœur une petite fille oubliée. Une jupe plissée, queue d'cheval à la sortie du lycée. Que chantait-elle ?",
     answer: "Un truc qui m’colle encore au coeur et au corps",
   },
   {
@@ -310,16 +300,14 @@ window.QUESTIONS = [
     id: 39,
     title: "Alexandrie Alexandra",
     artist: "Claude François",
-    question:
-      "Les sirènes du port d'Alexandrie chantent encore la même mélodie. Que fait la lumière du phare d'Alexandrie ?",
+    question: "Les sirènes du port d'Alexandrie chantent encore la même mélodie. Que fait la lumière du phare d'Alexandrie ?",
     answer: "Elle fait naufrager les papillons de ma jeunesse",
   },
   {
     id: 40,
     title: "Le chanteur",
     artist: "Daniel Balavoine",
-    question:
-      "Je m’appelle Henri. Pourquoi je veux écrire une chanson dans le vent, un air gai, chic et entraînant ?",
+    question: "Je m’appelle Henri. Pourquoi je veux écrire une chanson dans le vent, un air gai, chic et entraînant ?",
     answer: "Pour faire danser dans les soirées de monsieur Durand",
   },
   {
@@ -333,39 +321,35 @@ window.QUESTIONS = [
     id: 42,
     title: "Le blues du businessman",
     artist: "Claude Dubois",
-    question:
-      "J'aurais voulu être un artiste. Mais pour pouvoir faire quoi ?",
+    question: "J'aurais voulu être un artiste. Mais pour pouvoir faire quoi ?",
     answer: "Mon numéro",
   },
   {
     id: 43,
     title: "Quand on arrive en ville",
     artist: "Daniel Balavoine",
-    question:
-      "On n’a pas l'air virils, mais on fait peur à voir. Que se passe t’il quand on arrive en ville ?",
+    question: "On n’a pas l'air virils, mais on fait peur à voir. Que se passe t’il quand on arrive en ville ?",
     answer: "Tout l'monde change de trottoir",
   },
   {
     id: 44,
     title: "SOS d’un terrien en détresse",
     artist: "Daniel Balavoine",
-    question: "Pourquoi je vis, pourquoi je meurs? Voici le S.O.S de qui ?",
+    question: "Pourquoi je vis, pourquoi je meurs ? Voici le S.O.S de qui ?",
     answer: "D'un terrien en détresse",
   },
   {
     id: 45,
     title: "Je l’aime à mourir",
     artist: "Francis Cabrel",
-    question:
-      "Moi je n'étais rien et voilà qu'aujourd'hui. De quoi suis-je le gardien ?",
+    question: "Moi je n'étais rien et voilà qu'aujourd'hui. De quoi suis-je le gardien ?",
     answer: "Du sommeil de ses nuits",
   },
   {
     id: 46,
     title: "Le coup de soleil",
     artist: "Richard Cocciante",
-    question:
-      "Mais tu n'es pas là et si je rêve, tant pis. Que se passe t-il quand tu t'en vas ?",
+    question: "Mais tu n'es pas là et si je rêve, tant pis. Que se passe t-il quand tu t'en vas ?",
     answer: "J’dors plus la nuit",
   },
   {
@@ -379,16 +363,14 @@ window.QUESTIONS = [
     id: 48,
     title: "Il jouait du piano debout",
     artist: "France Gall",
-    question:
-      "C’est peut-être un détail pour vous, mais pour moi ça veut dire beaucoup. Que faisait-il de particulier ?",
+    question: "C’est peut-être un détail pour vous, mais pour moi ça veut dire beaucoup. Que faisait-il de particulier ?",
     answer: "Il jouait du piano debout",
   },
   {
     id: 49,
     title: "La groupie du pianiste",
     artist: "Michel Berger",
-    question:
-      "Elle fout toute sa vie en l'air,et toute sa vie, c'est pas grand-chose. Qui est-elle ?",
+    question: "Elle fout toute sa vie en l'air,et toute sa vie, c'est pas grand-chose. Qui est-elle ?",
     answer: "La groupie du pianiste",
   },
   {
@@ -402,56 +384,49 @@ window.QUESTIONS = [
     id: 51,
     title: "Mon fils ma bataille",
     artist: "Daniel Balavoine",
-    question:
-      "Les juges et les lois, ça me fait pas peur. J'vais tout casser si quoi ?",
+    question: "Les juges et les lois, ça me fait pas peur. J'vais tout casser si quoi ?",
     answer: "Si vous touchez au fruit de mes entrailles",
   },
   {
     id: 52,
     title: "Couleur menthe à l’eau",
     artist: "Eddy Mitchell",
-    question:
-      "Comment était-elle maquillée, celle qui était accoudée au juke-box ?",
+    question: "Comment était-elle maquillée, celle qui était accoudée au juke-box ?",
     answer: "Comme une star de ciné",
   },
   {
     id: 53,
     title: "Les lacs du Connemara",
     artist: "Michel Sardou",
-    question:
-      "Au Connemara, que colorent les nuages noirs qui viennent du nord ?",
+    question: "Au Connemara, que colorent les nuages noirs qui viennent du nord ?",
     answer: "Ils colorent la terre, les lacs, les rivières",
   },
   {
     id: 54,
     title: "Résiste",
     artist: "France Gall",
-    question:
-      "Que faire si tu réalises que la vie n'est pas là. Que le matin, tu te lèves sans savoir où tu vas ?",
+    question: "Que faire si tu réalises que la vie n'est pas là. Que le matin, tu te lèves sans savoir où tu vas ?",
     answer: "Résiste",
   },
   {
     id: 55,
     title: "Il est libre Max",
     artist: "Hervé Christiani",
-    question:
-      "Il est libre alors que ne joue pas Max dans le panier de crabes ?",
+    question: "Il est libre, alors Max ne joue pas quoi dans le panier de crabes ?",
     answer: "Les homards",
   },
   {
     id: 56,
     title: "Quand la musique est bonne",
     artist: "Jean-Jacques Goldman",
-    question:
-      "J'ai trop saigné sur les Gibson et trop rôdé dans les Tobacco Road. Y'a plus que les caisses qui me raisonnent et quand je me casse, comment est-ce que je voyage ?",
+    question: "Y'a plus que les caisses qui me raisonnent et quand je me casse, comment est-ce que je voyage ?",
     answer: "Toujours en fraude",
   },
   {
     id: 57,
     title: "Ça c’est vraiment toi",
     artist: "Téléphone",
-    question:
-      "Quelque chose en toi ne tourne pas rond. Mais autour de moi, que ce passe-t-il ?",
+    question: "Quelque chose en toi ne tourne pas rond. Mais autour de moi, que ce passe-t-il ?",
     answer: "Tout tourne si rond",
   },
   {
@@ -465,48 +440,42 @@ window.QUESTIONS = [
     id: 59,
     title: "Les corons",
     artist: "Pierre Bachelet",
-    question:
-      "Au nord, c'étaient les corons. La terre c'était le charbon. Et le ciel c'était quoi ?",
-    answer: "L’horizon",
+    question: "Au nord, c'étaient les corons. La terre c'était le charbon. Et le ciel c'était quoi ? Et les hommes ?",
+    answer: "L’horizon et des mineurs de fond",
   },
   {
     id: 60,
     title: "Au bout de mes rêves",
-    artist: "Jean-Jaques Goldman",
-    question:
-      "Où est-ce que j'irai au bout de mes rêves. Tout au bout de mes rêves.",
+    artist: "Jean-Jacques Goldman",
+    question: "Où est-ce que j'irai au bout de mes rêves. Tout au bout de mes rêves.",
     answer: "Où la raison s'achève",
   },
   {
     id: 61,
     title: "Mourir sur scène",
     artist: "Dalida",
-    question:
-      "Il y a ceux qui veulent mourir un jour de pluie et d'autres en plein soleil.\nComment veulent mourir ceux qui veulent le faire seuls dans un lit.",
+    question: "Il y a ceux qui veulent mourir un jour de pluie et d'autres en plein soleil. Comment veulent mourir ceux qui veulent le faire seuls dans un lit.",
     answer: "Tranquilles dans leur sommeil",
   },
   {
     id: 62,
     title: "Dès que le vent soufflera",
     artist: "Renaud",
-    question:
-      "C'est pas l'homme qui prend la mer\nC'est la mer qui prend l'homme. Quel jour la mer m’a t-elle pris ?",
+    question: "C'est pas l'homme qui prend la mer. C'est la mer qui prend l'homme. Quel jour la mer m’a t-elle pris ?",
     answer: "Un mardi",
   },
   {
     id: 63,
     title: "On va s’aimer",
     artist: "Gilbert Montagné",
-    question:
-      "On va s'aimer, à toucher le ciel. Se séparer, à brûler nos ailes\nEt se retrouver comme qui ?",
+    question: "On va s'aimer, à toucher le ciel. Se séparer, à brûler nos ailes. Et se retrouver comme qui ?",
     answer: "Les hirondelles",
   },
   {
     id: 64,
     title: "Envole moi",
     artist: "Jean-Jacques Goldman",
-    question:
-      "J'ai pas choisi de naître ici entre l'ignorance et la violence et l'ennui\nJ'm'en sortirai, j'me le promets et s'il le faut, qu’est-ce que je ferai ?",
+    question: "J'ai pas choisi de naître ici entre l'ignorance et la violence et l'ennui. J'm'en sortirai, j'me le promets et s'il le faut, qu’est-ce que je ferai ?",
     answer: "J'emploierai des moyens légaux",
   },
   {
@@ -520,32 +489,28 @@ window.QUESTIONS = [
     id: 66,
     title: "Femme libérée",
     artist: "Cookie Dingler",
-    question:
-      "A quoi la femme libérée est-elle abonnée ? Et qu’achète-t-elle en cachette ?",
+    question: "A quoi la femme libérée est-elle abonnée ? Et qu’achète-t-elle en cachette ?",
     answer: "Elle est abonnée à Marie-Claire. Elle achète Match en cachette",
   },
   {
     id: 67,
     title: "Un autre monde",
     artist: "Téléphone",
-    question:
-      "Je rêvais d'un autre monde où la terre et la lune seraient comment ?",
+    question: "Je rêvais d'un autre monde où la terre et la lune seraient comment ?",
     answer: "Où la terre serait ronde, et la lune serait blonde",
   },
   {
     id: 68,
     title: "L’Aziza",
     artist: "Daniel Balavoine",
-    question:
-      "L'Aziza ton étoile jaune c'est ta peau. Il ne faut pas qu’elle la porte comment ?",
+    question: "L'Aziza ton étoile jaune c'est ta peau. Il ne faut pas qu’elle la porte comment ?",
     answer: "Comme on porte un fardeau",
   },
   {
     id: 69,
     title: "Je te donne",
     artist: "Jean-Jacques Goldman",
-    question:
-      "Je te donne toutes mes différences. Tous ces défauts qui sont autant de chance.\nQu’est-ce qu’on ne sera jamais ?",
+    question: "Je te donne toutes mes différences. Tous ces défauts qui sont autant de chance. Qu’est-ce qu’on ne sera jamais ?",
     answer: "On sera jamais des standards, des gens bien comme il faut",
   },
   {
@@ -559,54 +524,49 @@ window.QUESTIONS = [
     id: 71,
     title: "Les démons de minuits",
     artist: "Images",
-    question: "Qui ça ? Qui ça ?",
+    question: "Qui ça ? (Qui ça ?)",
     answer: "Les démons de minuits",
   },
   {
     id: 72,
-    title: "Elle a les revolver",
+    title: "Elle a les yeux revolver",
     artist: "Marc Lavoine",
-    question: "À faire l'amour sur des malentendus\nQue vit-on toujours ?",
+    question: "À faire l'amour sur des malentendus. Que vit-on toujours ?",
     answer: "Des moments défendus",
   },
   {
     id: 73,
     title: "Mistral Gagnant",
     artist: "Renaud",
-    question:
-      "Quels étaient les bonbecs fabuleux qu'on piquait chez l'marchand ?",
+    question: "Quels étaient les bonbecs fabuleux qu'on piquait chez l'marchand ?",
     answer: "Car en Sac et Minto, Caramels à un franc et les Mistrals gagnants",
   },
   {
     id: 74,
     title: "Je te promets",
     artist: "Johnny Hallyday",
-    question:
-      "J'y crois comme à ta peau. À tes bras qui me serrent\nJ'te promets une histoire comment ?",
+    question: "J'y crois comme à ta peau. À tes bras qui me serrent. J'te promets une histoire comment ?",
     answer: "Différente des autres",
   },
   {
     id: 75,
     title: "Ça fait rire les oiseaux",
     artist: "La compagnie créole",
-    question:
-      "Ça fait rire les oiseaux, ça fait chanter les abeilles. Mais ça fait danser qui ?",
+    question: "Ça fait rire les oiseaux, ça fait chanter les abeilles. Et ça fait danser qui ?",
     answer: "Les écureuils",
   },
   {
     id: 76,
     title: "Ella elle l’a",
     artist: "France Gall",
-    question:
-      "Ella elle l'a ce je n'sais quoi que d'autres n'ont pas et qui nous fait quoi ?",
+    question: "Ella elle l'a, ce je n'sais quoi, que d'autres n'ont pas et qui nous fait quoi ?",
     answer: "Qui nous met dans un drôle d'état",
   },
   {
     id: 77,
     title: "Là-bas",
     artist: "Jean-Jacques Goldman",
-    question:
-      "Là-bas, tout est neuf et tout est sauvage. Libre continent, sans grillage. Ici, comment sont nos rêves ?",
+    question: "Là-bas, tout est neuf et tout est sauvage. Libre continent, sans grillage. Ici, comment sont nos rêves ?",
     answer: "Étroits",
   },
   {
@@ -620,32 +580,28 @@ window.QUESTIONS = [
     id: 79,
     title: "Elle a fait un bébé toute seule",
     artist: "Jean-Jacques Goldman",
-    question:
-      "Elle a fait un bébé toute seule. Qu’est-ce qui n’était plus à la mode dans ces années un peu folles ?",
+    question: "Elle a fait un bébé toute seule. Qu’est-ce qui n’était plus à la mode dans ces années un peu folles ?",
     answer: "Les papas",
   },
   {
     id: 80,
     title: "Viens boire un p’tit coup à la maison",
     artist: "Licence IV",
-    question:
-      "Qu’est-ce qu’il y a quand tu viens boire un p’tit coup à la maison ?",
+    question: "Qu’est-ce qu’il y a quand tu viens boire un p’tit coup à la maison ?",
     answer: "Y a du blanc, y a du rouge du saucisson",
   },
   {
     id: 81,
     title: "Nuit de folie",
     artist: "Début de soirée",
-    question:
-      "Que réveille en toi ce rythme qui t'entraîne jusqu'au bout de la nuit ?",
+    question: "Que réveille en toi ce rythme qui t'entraîne jusqu'au bout de la nuit ?",
     answer: "Le tourbillon d'un vent de folie",
   },
   {
     id: 82,
     title: "Est-ce que tu viens pour les vacances",
     artist: "David et Jonathan",
-    question:
-      "Est-ce que tu viens pour les vacances ? Moi, je n'ai pas changé d'adresse. Où serai-je un peu en avance ?",
+    question: "Est-ce que tu viens pour les vacances ? Moi, je n'ai pas changé d'adresse. Où serai-je un peu en avance ?",
     answer: "Au rendez-vous de nos promesses",
   },
   {
@@ -659,8 +615,7 @@ window.QUESTIONS = [
     id: 84,
     title: "Hélène",
     artist: "Roch Voisine",
-    question:
-      "Seul sur le sable, les yeux dans l'eau. L'été qui s'achève, où partiras-tu ?",
+    question: "Seul sur le sable, les yeux dans l'eau. L'été qui s'achève, où partiras-tu ?",
     answer: "À cent mille lieues de moi",
   },
   {
@@ -681,64 +636,56 @@ window.QUESTIONS = [
     id: 87,
     title: "Coeur de loup",
     artist: "Philippe Lafontaine",
-    question:
-      "Je n'ai qu'une seule envie, me laisser tenter. La victime est si belle. Mais comment est le crime ?",
+    question: "Je n'ai qu'une seule envie, me laisser tenter. La victime est si belle. Mais comment est le crime ?",
     answer: "Le crime est si gai",
   },
   {
     id: 88,
     title: "Place des grands hommes",
     artist: "Patrick Bruel",
-    question:
-      "On verra quand on aura quel âge sur les marches d'la place des grands hommes ?",
+    question: "On verra quand on aura quel âge sur les marches d'la place des grands hommes ?",
     answer: "30 ans",
   },
   {
     id: 89,
     title: "Tandem",
     artist: "Vanessa Paradis",
-    question:
-      "Il y a trop de M mais qu’est-ce qu’il n’y a jamais jamais dans le mot je t’aime ?",
+    question: "Il y a trop de M mais qu’est-ce qu’il n’y a jamais jamais dans le mot je t’aime ?",
     answer: "Jamais un seul N",
   },
   {
     id: 90,
     title: "Le jerk",
     artist: "Thierry Hasard",
-    question:
-      "Ils dansent quoi, Roger et Joséphine, sous les éclairs des stroboscopes ?",
+    question: "Ils dansent quoi, Roger et Joséphine, sous les éclairs des stroboscopes ?",
     answer: "Le jerk",
   },
   {
     id: 91,
     title: "Déjeuner en paix",
     artist: "Stéphan Eicher",
-    question:
-      "Cette fois je ne lui annoncerai pas la dernière hécatombe. Elle m'a dit qu'elle voulait quoi ?",
+    question: "Cette fois je ne lui annoncerai pas la dernière hécatombe. Elle m'a dit qu'elle voulait quoi ?",
     answer: "Déjeuner en paix",
   },
   {
     id: 92,
     title: "Désenchantée",
     artist: "Mylene Farmer",
-    question:
-      "Si je dois tomber de haut, que ma chute soit lente. Où ai-je trouvé du repos ?",
+    question: "Si je dois tomber de haut, que ma chute soit lente. Où ai-je trouvé du repos ?",
     answer: "Que dans l'indifférence",
   },
   {
     id: 93,
     title: "Le pouvoir des fleurs",
     artist: "Laurent Voulzy",
-    question:
-      "Avec quelles fleurs on peut changer les femmes et changer les hommes ?",
+    question: "Avec quelles fleurs on peut changer les femmes et changer les hommes ?",
     answer: "Des géraniums",
   },
   {
     id: 94,
     title: "Sensualité",
     artist: "Axelle Red",
-    question:
-      "Il paraît qu'après quelques temps la passion s'affaiblit. Pas toujours, apparemment.\nQue m'avait dit maman ?",
+    question: "Il paraît qu'après quelques temps la passion s'affaiblit. Pas toujours, apparemment. Que m'avait dit maman ?",
     answer: "Ralentis, désir ou amour, tu le sauras un jour",
   },
   {
@@ -759,8 +706,7 @@ window.QUESTIONS = [
     id: 97,
     title: "Ce rêve bleu",
     artist: "Aladin",
-    question:
-      "Ce rêve bleu, c'est un nouveau monde en couleur. Où personne ne nous dit quoi ?",
+    question: "Ce rêve bleu, c'est un nouveau monde en couleur. Où personne ne nous dit quoi ?",
     answer: "C'est interdit, de croire encore au bonheur",
   },
   {
@@ -776,7 +722,7 @@ window.QUESTIONS = [
     title: "La corrida",
     artist: "Francis Cabrel",
     question:
-      "Andalousie, je me souviens les prairies bordées de cactus\nDevant qui je ne vais pas trembler ?",
+      "Andalousie, je me souviens les prairies bordées de cactus. Devant qui je ne vais pas trembler ?",
     answer: "Ce pantin, ce minus",
   },
   {
@@ -814,7 +760,7 @@ window.QUESTIONS = [
     title: "Partir un jour",
     artist: "2be3",
     question:
-      "Partir un jour sans retour. Effacer notre amour sans se retourner. Ne pas regretter\nEt garder quoi ?",
+      "Partir un jour sans retour. Effacer notre amour sans se retourner. Ne pas regretter. Et garder quoi ?",
     answer: "Les instants qu'on a volés",
   },
   {
@@ -823,7 +769,7 @@ window.QUESTIONS = [
     artist: "Khaled",
     question:
       "Comme si j’n’existais pas. Elle est passée à côté de moi. Que lui ai-je dit ?",
-    answer: "J’ai dit Aïcha, prend tout est pour toi",
+    answer: "J’ai dit Aïcha, prends, tout est pour toi",
   },
   {
     id: 106,
@@ -838,7 +784,7 @@ window.QUESTIONS = [
     title: "Je t’aime",
     artist: "Lara fabian",
     question:
-      "D'accord, la petite fille en moi souvent te réclamait.\nQue faisais-tu presque comme une mère ?",
+      "D'accord, la petite fille en moi souvent te réclamait. Que faisais-tu presque comme une mère ?",
     answer: "Tu me bordais, me protégeais",
   },
   {
@@ -861,7 +807,7 @@ window.QUESTIONS = [
     id: 110,
     title: "Il est vraiment phénoménal",
     artist: "Phenomenal club",
-    question: "Il mériterait d'être dans le journal de qui ?",
+    question: "Il est vraiment phénoménal. Il mériterait d'être dans le journal de qui ?",
     answer: "De Claire Chazal",
   },
   {
@@ -908,7 +854,7 @@ window.QUESTIONS = [
     title: "L’hymne de nos campagnes",
     artist: "Tryo",
     question:
-      "Et les « mans » faut faire la part des choses, il est grand temps de faire une pause\nDe troquer cette vie morose contre quoi ?",
+      "Et les « mans » faut faire la part des choses, il est grand temps de faire une pause. De troquer cette vie morose contre quoi ?",
     answer: "Le parfum d'une rose",
   },
   {
@@ -954,7 +900,7 @@ window.QUESTIONS = [
     title: "Tu ne m’as pas laissé le temps",
     artist: "David Hallyday",
     question:
-      "On devrait toujours dire avant, l'importance que les gens prennent\nTant qu'il est encore temps. Mais que s’est-il passé ?",
+      "On devrait toujours dire avant, l'importance que les gens prennent. Tant qu'il est encore temps. Mais que s’est-il passé ?",
     answer: "Tu ne m'as pas laissé le temps",
   },
   {
@@ -986,7 +932,7 @@ window.QUESTIONS = [
     title: "Seul",
     artist: "Garou",
     question:
-      "On a beau tout avoir, l'argent, l'amour, la gloire\nIl y a toujours un soir où l'on se retrouve comment ?",
+      "On a beau tout avoir, l'argent, l'amour, la gloire. Il y a toujours un soir où l'on se retrouve comment ?",
     answer: "Seul. Seul au point de départ",
   },
   {
@@ -994,7 +940,7 @@ window.QUESTIONS = [
     title: "Ces soirées-là",
     artist: "Yannick",
     question:
-      "On drague, on branche toi-même tu sais pourquoi. Alors pourquoi ?",
+      "On drague, on branche, toi-même tu sais pourquoi. Alors pourquoi ?",
     answer: "Pour qu'on finisse ensemble toi et moi",
   },
   {
@@ -1002,7 +948,7 @@ window.QUESTIONS = [
     title: "La voix des sages",
     artist: "Yannick Noah",
     question:
-      "Quand j'oublie ce que je crois, ils me redonnent la foi. Alors j'entends, j'entends quoi ?",
+      "Et quand j'oublie ce que je crois, ils me redonnent la foi. Alors j'entends, j'entends quoi ?",
     answer: "J'entends la voix des sages",
   },
   {
@@ -1018,7 +964,7 @@ window.QUESTIONS = [
     title: "Sous le vent",
     artist: "Garou, Céline Dion",
     question: "Fais comme si j'avais pris la mer. Qu’est-ce que j’ai sorti ?",
-    answer: "J'ai sorti la grande voile",
+    answer: "J'ai sorti la grand voile",
   },
   {
     id: 131,
@@ -1032,7 +978,7 @@ window.QUESTIONS = [
     title: "Toutes les femmes de ta vie",
     artist: "L5",
     question:
-      "Toutes les femmes de ta vie en moi réunies\nTon âme sœur, ton égérie et parfois qui ?",
+      "Toutes les femmes de ta vie en moi réunies. Ton âme sœur, ton égérie et parfois qui ?",
     answer: "Parfois ta meilleure ennemie",
   },
   {
@@ -1040,7 +986,7 @@ window.QUESTIONS = [
     title: "À ma place",
     artist: "Axel Bauer, Zazie",
     question:
-      "Je n'attends pas de toi que tu sois la même. Je n'attends pas de toi que tu me comprennes\nMais seulement quoi ?",
+      "Je n'attends pas de toi que tu sois la même. Je n'attends pas de toi que tu me comprennes. Mais seulement quoi ?",
     answer: "Que tu m'aimes",
   },
   {
@@ -1079,7 +1025,7 @@ window.QUESTIONS = [
     title: "En apesanteur",
     artist: "Calogero",
     question:
-      "Pourvu que les secondes soient des heures, en apesanteur.\nPourvu qu'on soit les seuls, où ça ?",
+      "Pourvu que les secondes soient des heures, en apesanteur. Pourvu qu'on soit les seuls, où ça ?",
     answer: "Dans cet ascenseur",
   },
   {
@@ -1087,7 +1033,7 @@ window.QUESTIONS = [
     title: "Marie",
     artist: "Johnny Hallyday",
     question:
-      "Oh Marie si tu savais tout le mal que l'on me fait. Oh Marie si je pouvais me reposer, où ça ?",
+      "Oh Marie, si tu savais, tout le mal que l'on me fait. Oh Marie si je pouvais me reposer, où ça ?",
     answer: "Dans tes bras nus",
   },
   {
@@ -1310,7 +1256,7 @@ window.QUESTIONS = [
     title: "Belle demoiselle",
     artist: "Christophe Maé",
     question:
-      "Sa démarche lui donne des ailes mais j'ose pas m'emballer. Si jamais je m'approche d'elle,\nQue se passe-t-il ?",
+      "Sa démarche lui donne des ailes mais j'ose pas m'emballer. Si jamais je m'approche d'elle, que se passe-t-il ?",
     answer: "Aucun doute, elle s'envole comme une hirondelle",
   },
   {
@@ -1348,7 +1294,7 @@ window.QUESTIONS = [
     title: "Ça m’énerve",
     artist: "Helmut Fritz",
     question:
-      "J'ai un cadeau à faire de chez Zadig & Voltaire. Le pull où c'est marqué \"Rock\".\nMais c’est quoi le problème ?",
+      "J'ai un cadeau à faire de chez Zadig & Voltaire. Le pull où c'est marqué \"Rock\". Mais c’est quoi le problème ?",
     answer: "Y’a la rupture de stock",
   },
   {
@@ -1356,7 +1302,7 @@ window.QUESTIONS = [
     title: "J’aimerais tellement",
     artist: "Jena Lee",
     question:
-      "Je dois tout recommencer une nouvelle fois. Baby, pardonne-moi si je fais un faux pas.\nTu sais, j’aimerais tellement quoi ?",
+      "Je dois tout recommencer une nouvelle fois. Baby, pardonne-moi si je fais un faux pas. Tu sais, j’aimerais tellement quoi ?",
     answer: "Te dire ce que veut mon cœur",
   },
   {
@@ -1380,7 +1326,7 @@ window.QUESTIONS = [
     title: "Je veux",
     artist: "Zaz",
     question:
-      "Je veux d'l'amour, d'la joie, de la bonne humeur. C'n'est pas votre argent qui f'ra mon bonheur. Comment je veux crever ?",
+      "Je veux d'l'amour, d'la joie, de la bonne humeur. Ce n'est pas votre argent qui fera mon bonheur. Comment je veux crever ?",
     answer: "Moi j'veux crever la main sur le cœur.",
   },
   {
@@ -1395,7 +1341,7 @@ window.QUESTIONS = [
     title: "Soulman",
     artist: "Ben l’oncle soul",
     question:
-      "J'ai pas le regard de Spike Lee. J'ai pas le génie de qui ?\nJ'ai pas la sagesse de Gandhi. L'assurance de qui ?",
+      "J'ai pas le regard de Spike Lee. J'ai pas le génie de qui ? J'ai pas la sagesse de Gandhi. L'assurance de qui ?",
     answer: "De Vinci\nMohamed Ali",
   },
   {
@@ -1411,7 +1357,7 @@ window.QUESTIONS = [
     title: "Wati by night",
     artist: "Sexion d’assaut",
     question:
-      "Au parking de la boite, toutes sortes de plaques : 9.1 ; 9.2 ; 9.3 ; 9.4. Tout Paris est al.\nHey mais y a même qui ?",
+      "Au parking de la boite, toutes sortes de plaques : 9.1 ; 9.2 ; 9.3 ; 9.4. Tout Paris est al. Hey mais y a même qui ?",
     answer: "Les gens du 7.7",
   },
   {
@@ -1427,7 +1373,7 @@ window.QUESTIONS = [
     title: "Elle me dit",
     artist: "Mika",
     question:
-      "Elle me dit, t deviendras milliardaire, t’auras de quoi être fier. Ne finis pas comme qui ?",
+      "Elle me dit, tu deviendras milliardaire, t’auras de quoi être fier. Ne finis pas comme qui ?",
     answer: "Ton père",
   },
   {
@@ -1435,7 +1381,7 @@ window.QUESTIONS = [
     title: "L’horloge tourne",
     artist: "Michaël Miro",
     question:
-      "Un SMS vient d’arriver, j’ai 20 ans. On l’a fait sans se protéger mais j'veux pas d’un enfant.\nL’horloge tourne, les minutes infanticides, et moi je rêve de quoi ?",
+      "Un SMS vient d’arriver, j’ai 20 ans. On l’a fait sans se protéger mais j'veux pas d’un enfant. L’horloge tourne, les minutes infanticides, et moi je rêve de quoi ?",
     answer: "De remonter le temps",
   },
   {
@@ -1492,7 +1438,7 @@ window.QUESTIONS = [
     title: "Et alors",
     artist: "Shy’m",
     question:
-      "Et Alors,mais qu'est-ce-que ça te fait, si j'ose les nœuds pap, et quoi ?",
+      "Et Alors, mais qu'est-ce-que ça te fait, si j'ose les nœuds pap, et quoi ?",
     answer: "Les Derby garçonnes décalées",
   },
   {
@@ -1500,7 +1446,7 @@ window.QUESTIONS = [
     title: "Papaoutai",
     artist: "Stromae",
     question:
-      "Dites-moi d’où il vient enfin je saurai où je vais. Maman dit que lorsqu’on cherche bien\nqu’est-ce qui se passe ?",
+      "Dites-moi d’où il vient enfin je saurai où je vais. Maman dit que lorsqu’on cherche bien, qu’est-ce qui se passe ?",
     answer: "On finit toujours par trouver",
   },
   {
@@ -1553,7 +1499,7 @@ window.QUESTIONS = [
     id: 199,
     title: "Pas là",
     artist: "Vianney",
-    question: "Je suis une cruche percée, de plus, j’ai quoi ?",
+    question: "Je suis une cruche, percée de plus, j’ai quoi ?",
     answer: "La peau craquelée",
   },
   {
@@ -1576,7 +1522,7 @@ window.QUESTIONS = [
     title: "Jour 1",
     artist: "Louane",
     question:
-      "C'est le jour 1, celui qu'on retient. Celui qui qui fait quoi quand tu me remplaces ?",
+      "C'est le jour 1, celui qu'on retient. Celui qui fait quoi quand tu me remplaces ?",
     answer: "Celui qui s'efface",
   },
   {
@@ -1600,7 +1546,7 @@ window.QUESTIONS = [
     title: "La Grenade",
     artist: "Clara Luciani",
     question:
-      "Qu'est-ce que tu regardes? T'as jamais vu une femme qui se bat Suis-moi dans la ville blafarde et je te montrerai quoi ?",
+      "Qu'est-ce que tu regardes ? T'as jamais vu une femme qui se bat ? Suis-moi dans la ville blafarde et je te montrerai quoi ?",
     answer: "Comme je mords, comme j'aboie",
   },
   {
@@ -1608,7 +1554,7 @@ window.QUESTIONS = [
     title: "Balance ton quoi",
     artist: "Angèle",
     question:
-      "Où est-ce que je passerai pas parce que mes mots sont pas très beaux ?",
+      "Où est-ce que je passerai pas, parce que mes mots sont pas très beaux ?",
     answer: "À la radio",
   },
   {
@@ -1622,7 +1568,7 @@ window.QUESTIONS = [
     id: 208,
     title: "Pookie",
     artist: "Aya Nakamura",
-    question: "Bla bla bla, ferme la porte, t'as quoi dans l'side ?",
+    question: "Bla bla bla, ferme la porte, t'as quoi dans l'side (ou l'sas) ?",
     answer: "La pookie",
   },
   {
@@ -1669,7 +1615,7 @@ window.QUESTIONS = [
     title: "Comme un homme",
     artist: "Mulan",
     question:
-      "Comme un homme sois plus violent que le cours du torrent et plus puissant que quoi ?",
+      "Comme un homme, sois plus violent que le cours du torrent et plus puissant que quoi ?",
     answer: "Les ouragans",
   },
   {
@@ -1752,7 +1698,7 @@ window.QUESTIONS = [
   },
   {
     id: 225,
-    title: "Cho cacao",
+    title: "Cho Ka Ka O",
     artist: "Annie Cordy",
     question: "Moi je te donne quoi, si tu me donnes des noix de coco ?",
     answer: "Mes ananas",
